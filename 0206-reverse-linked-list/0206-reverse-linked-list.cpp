@@ -13,25 +13,27 @@ public:
     ListNode* reverseList(ListNode* head) {
 
         if(head==NULL||head->next==NULL) return head;
+        ListNode* current=head;
+        ListNode* prev=NULL;
+        ListNode* future=NULL;
+    
+        while(current!=NULL){
+            future= current->next;
+            current->next=prev;
+            prev= current;
+            current=future;
+           
+            
+
+
+
+
+           
+           
+        }
        
-       ListNode* temp=head;
-       stack<int> st;
-       while(temp!=NULL){
-
-        st.push(temp->val);
-
-        temp=temp->next;
-
-       }
-
-       temp=head;
-       while(temp!=NULL){
-        temp->val=st.top();
-        st.pop();
-        temp=temp->next;
-
-       }
-       return head;
+    
+        return prev;
         
     }
 };
