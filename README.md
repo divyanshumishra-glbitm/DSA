@@ -119,6 +119,7 @@ My DSA and LeetCode Solutions
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0206-reverse-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0326-power-of-three](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0509-fibonacci-number/) | Easy |
@@ -150,6 +151,7 @@ My DSA and LeetCode Solutions
 | [0160-intersection-of-two-linked-lists](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0189-rotate-array](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0202-happy-number/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0283-move-zeroes/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -320,6 +322,7 @@ My DSA and LeetCode Solutions
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0234-palindrome-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0682-baseball-game/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/divyanshumishra-glbitm/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/divyanshumishra-glbitm/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -366,6 +369,7 @@ My DSA and LeetCode Solutions
 | [0142-linked-list-cycle-ii](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0206-reverse-linked-list/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/divyanshumishra-glbitm/DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
