@@ -382,4 +382,8 @@ My DSA and LeetCode Solutions
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/divyanshumishra-glbitm/DSA/tree/main/0142-linked-list-cycle-ii/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/divyanshumishra-glbitm/DSA/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
